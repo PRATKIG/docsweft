@@ -1,0 +1,9 @@
+# Kettle
+
+> A sample timer.
+
+## Guides
+
+- [Install](/install.html.md): One file, no setup.
+- Brew times are on the next page
+- [Setup](/install.html.md): Listed twice.

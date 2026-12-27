@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "docsweft"
+version = "0.1.0"
+description = "llms.txt generator and validator: crawl any website and get an llms.txt file plus a clean Markdown copy of every page for AI agents. Free Python CLI, no API key."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["llms-txt", "llmo", "ai-agents", "documentation", "markdown", "seo", "llms-txt-generator", "python", "cli"]
+dependencies = ["crawlquill @ git+https://github.com/PRATKIG/crawlquill"]
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/docsweft"
+
+[project.scripts]
+docsweft = "docsweft.cli:main"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
